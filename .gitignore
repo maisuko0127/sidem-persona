@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.tsbuildinfo
+build.log
+shot-*.png
+crop-*.png
+.vite/
+.DS_Store
